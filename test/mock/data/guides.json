@@ -1,0 +1,16 @@
+{
+  "stamp": "mock-guides#1",
+  "processes": [
+    {
+      "id": "purchase-requisition",
+      "title": "Purchase requisition to purchase order (workspace copy)",
+      "area": "Procurement",
+      "steps": [
+        { "id": "create", "title": "Create the requisition", "path": "Procurement and sourcing > Purchase requisitions", "form": "PurchReqTable", "menuItem": null,
+          "what": "The preparer creates a header and lines in Draft.", "ours": "We always add the cost center first.",
+          "actions": [{ "label": "New", "does": "Creates the header", "menuItem": null }] },
+        { "id": "release", "title": "Release to a purchase order", "path": null, "form": "PurchTable", "menuItem": null, "what": "The buyer releases approved lines.", "ours": "", "actions": [] }
+      ]
+    }
+  ]
+}

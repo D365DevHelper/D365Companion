@@ -1,0 +1,181 @@
+{
+  "companion": 1,
+  "environments": [
+    {
+      "id": "e-dev",
+      "name": "DEV",
+      "short": "DEV",
+      "kind": "dev",
+      "origin": "http://dev.fno.localhost:4300",
+      "defaultCompany": "USMF",
+      "expectedCompanies": [
+        "USMF",
+        "USRT",
+        "DEMF"
+      ],
+      "lng": null,
+      "appConnection": null,
+      "order": 1
+    },
+    {
+      "id": "e-uat",
+      "name": "UAT",
+      "short": "UAT",
+      "kind": "uat",
+      "origin": "http://uat.fno.localhost:4300",
+      "defaultCompany": "USMF",
+      "expectedCompanies": [
+        "USMF",
+        "USRT",
+        "DEMF"
+      ],
+      "lng": null,
+      "appConnection": null,
+      "order": 2
+    },
+    {
+      "id": "e-prod",
+      "name": "PROD",
+      "short": "PROD",
+      "kind": "prod",
+      "origin": "http://prod.fno.localhost:4300",
+      "defaultCompany": "USMF",
+      "expectedCompanies": [
+        "USMF",
+        "USRT",
+        "DEMF"
+      ],
+      "lng": null,
+      "appConnection": null,
+      "order": 3
+    }
+  ],
+  "routes": {
+    "id": "root",
+    "type": "folder",
+    "name": "",
+    "children": [
+      {
+        "id": "f1",
+        "type": "folder",
+        "name": "Procurement",
+        "children": [
+          {
+            "id": "f2",
+            "type": "folder",
+            "name": "Purchase requisitions",
+            "children": [
+              {
+                "id": "f3",
+                "type": "folder",
+                "name": "Inquiries",
+                "children": [
+                  {
+                    "id": "r1",
+                    "type": "route",
+                    "name": "All purchase requisitions",
+                    "target": {
+                      "kind": "mi",
+                      "name": "PurchReqTableListPage"
+                    },
+                    "company": null,
+                    "params": {},
+                    "q": null,
+                    "tags": [
+                      "pr"
+                    ],
+                    "onlyEnvs": null,
+                    "overrides": {
+                      "e-prod": {
+                        "target": {
+                          "kind": "mi",
+                          "name": "PurchReqTableListPage"
+                        },
+                        "company": "USMF"
+                      }
+                    }
+                  },
+                  {
+                    "id": "r2",
+                    "type": "route",
+                    "name": "Requisition by id (DEV only)",
+                    "target": {
+                      "kind": "table",
+                      "name": "PurchReqTable"
+                    },
+                    "company": null,
+                    "params": {},
+                    "q": null,
+                    "tags": [],
+                    "onlyEnvs": [
+                      "e-dev"
+                    ],
+                    "overrides": {}
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4",
+            "type": "folder",
+            "name": "Purchase orders",
+            "children": [
+              {
+                "id": "r3",
+                "type": "route",
+                "name": "Purchase order",
+                "target": {
+                  "kind": "mi",
+                  "name": "PurchTable"
+                },
+                "company": null,
+                "params": {},
+                "q": null,
+                "tags": [],
+                "onlyEnvs": null,
+                "overrides": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "type": "folder",
+        "name": "Vendors",
+        "children": [
+          {
+            "id": "r4",
+            "type": "route",
+            "name": "Vendor",
+            "target": {
+              "kind": "mi",
+              "name": "VendTable"
+            },
+            "company": null,
+            "params": {},
+            "q": null,
+            "tags": [],
+            "onlyEnvs": null,
+            "overrides": {}
+          }
+        ]
+      },
+      {
+        "id": "r5",
+        "type": "route",
+        "name": "Team board",
+        "target": {
+          "kind": "url",
+          "path": "https://dev.azure.com/contoso/finance-board"
+        },
+        "overrides": {}
+      }
+    ]
+  },
+  "settings": {
+    "pageSize": 200,
+    "pinnedEnvs": 3
+  }
+}

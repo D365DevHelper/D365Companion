@@ -1,0 +1,31 @@
+# Build output and dependencies
+dist/
+node_modules/
+*.zip
+*.xpi
+
+# Exports and settings files that may hold environment addresses or data
+*.csv
+companion-settings*.json
+companion-catalog.json
+
+# Local working notes and agent instructions
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+docs/plans/
+docs/research/
+
+# Test output
+test-results/
+playwright-report/
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*

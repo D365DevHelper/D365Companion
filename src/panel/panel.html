@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <title>D365 Companion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../ui/tokens.css">
+  <link rel="stylesheet" href="../ui/base.css">
+  <link rel="stylesheet" href="panel.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="panel.js"></script>
+</head>
+<body>
+  <main id="app">
+    <header id="env-bar" class="s-bar"></header>
+    <nav id="mode-tabs" class="s-tabs" role="tablist" aria-label="Mode"></nav>
+    <section id="go-mode" class="mode" role="tabpanel"></section>
+    <!-- Slot for WP5 ("This page"): panel.js mounts ./page.js here when that module exists. -->
+    <section id="page-mode" class="mode hidden" role="tabpanel"></section>
+  </main>
+</body>
+</html>

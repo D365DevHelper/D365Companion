@@ -1,0 +1,311 @@
+{
+  "generated": "seed (fictional values; control names unconfirmed, see UNVERIFIED.md)",
+  "pages": [
+    {
+      "mi": "PurchReqTableListPage",
+      "kind": "display",
+      "title": "All purchase requisitions",
+      "controls": [
+        {
+          "controlName": "FilterPurchReqId",
+          "label": "Purchase requisition",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "FilterRequisitionStatus",
+          "label": "Status",
+          "role": "field",
+          "type": "enum"
+        },
+        {
+          "controlName": "FilterRequesterName",
+          "label": "Requester",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "NewButton",
+          "label": "New",
+          "role": "button",
+          "type": "button"
+        },
+        {
+          "controlName": "ExportButton",
+          "label": "Export",
+          "role": "button",
+          "type": "button"
+        }
+      ],
+      "grid": {
+        "controlName": "PurchReqTableListGrid",
+        "columns": [
+          {
+            "controlName": "PurchReqId",
+            "label": "Purchase requisition",
+            "role": "field",
+            "type": "string"
+          },
+          {
+            "controlName": "RequisitionStatus",
+            "label": "Status",
+            "role": "field",
+            "type": "enum"
+          },
+          {
+            "controlName": "Description",
+            "label": "Description",
+            "role": "field",
+            "type": "string"
+          },
+          {
+            "controlName": "RequesterName",
+            "label": "Requester",
+            "role": "field",
+            "type": "string"
+          },
+          {
+            "controlName": "RequisitionDate",
+            "label": "Requisition date",
+            "role": "field",
+            "type": "date"
+          },
+          {
+            "controlName": "TotalAmountIncludingTax",
+            "label": "Total amount",
+            "role": "field",
+            "type": "real"
+          }
+        ]
+      }
+    },
+    {
+      "mi": "PurchReqTable",
+      "kind": "display",
+      "title": "Purchase requisition",
+      "controls": [
+        {
+          "controlName": "PurchReqId",
+          "label": "Purchase requisition",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "Description",
+          "label": "Description",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "RequisitionStatus",
+          "label": "Status",
+          "role": "field",
+          "type": "enum"
+        },
+        {
+          "controlName": "RequesterName",
+          "label": "Requester",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "RequisitionDate",
+          "label": "Requisition date",
+          "role": "field",
+          "type": "date"
+        },
+        {
+          "controlName": "Currency",
+          "label": "Currency",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "TotalAmountIncludingTax",
+          "label": "Total amount",
+          "role": "field",
+          "type": "real"
+        },
+        {
+          "controlName": "Approve",
+          "label": "Approve",
+          "role": "button",
+          "type": "button"
+        }
+      ],
+      "tabs": [
+        "General",
+        "Lines",
+        "Approval"
+      ],
+      "grid": {
+        "controlName": "PurchReqLineGrid",
+        "columns": [
+          {
+            "controlName": "ItemNumber",
+            "label": "Item number",
+            "role": "field",
+            "type": "string"
+          },
+          {
+            "controlName": "Quantity",
+            "label": "Quantity",
+            "role": "field",
+            "type": "real"
+          },
+          {
+            "controlName": "LineAmount",
+            "label": "Line amount",
+            "role": "field",
+            "type": "real"
+          }
+        ]
+      }
+    },
+    {
+      "mi": "PurchTable",
+      "kind": "display",
+      "title": "Purchase order",
+      "controls": [
+        {
+          "controlName": "PurchaseOrderNumber",
+          "label": "Purchase order",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "VendAccount",
+          "label": "Vendor account",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "VendName",
+          "label": "Vendor name",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "OrderDate",
+          "label": "Order date",
+          "role": "field",
+          "type": "date"
+        },
+        {
+          "controlName": "PurchaseOrderStatus",
+          "label": "Status",
+          "role": "field",
+          "type": "enum"
+        },
+        {
+          "controlName": "Currency",
+          "label": "Currency",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "Confirm",
+          "label": "Confirm",
+          "role": "button",
+          "type": "button"
+        }
+      ],
+      "grid": {
+        "controlName": "PurchLineGrid",
+        "columns": [
+          {
+            "controlName": "LineNumber",
+            "label": "Line number",
+            "role": "field",
+            "type": "real"
+          },
+          {
+            "controlName": "ItemNumber",
+            "label": "Item number",
+            "role": "field",
+            "type": "string"
+          },
+          {
+            "controlName": "Quantity",
+            "label": "Quantity",
+            "role": "field",
+            "type": "real"
+          }
+        ]
+      }
+    },
+    {
+      "mi": "VendTable",
+      "kind": "display",
+      "title": "Vendor",
+      "controls": [
+        {
+          "controlName": "AccountNum",
+          "label": "Vendor account",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "Name",
+          "label": "Name",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "VendGroup",
+          "label": "Vendor group",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "Currency",
+          "label": "Currency",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "PaymTermId",
+          "label": "Payment terms",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "HoldStatus",
+          "label": "Hold status",
+          "role": "field",
+          "type": "enum"
+        }
+      ],
+      "tabs": [
+        "Address",
+        "Purchase",
+        "Invoice"
+      ]
+    },
+    {
+      "mi": "SysTableBrowser",
+      "kind": "display",
+      "title": "Table browser",
+      "showsTableNameFrom": "tableName",
+      "titleTemplate": "Table browser: {tableName}",
+      "controls": [
+        {
+          "controlName": "tableName",
+          "label": "Table name",
+          "role": "field",
+          "type": "string"
+        },
+        {
+          "controlName": "ShowData",
+          "label": "Show data",
+          "role": "button",
+          "type": "button"
+        }
+      ],
+      "grid": {
+        "controlName": "SysTableBrowserGrid",
+        "columns": []
+      }
+    }
+  ]
+}

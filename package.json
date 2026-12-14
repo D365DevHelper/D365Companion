@@ -1,0 +1,20 @@
+{
+  "name": "d365-companion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension for Dynamics 365 Finance and Operations developers: links across environments, a data entity viewer and page tools.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/D365DevHelper/D365Companion.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/unit",
+    "mock": "node test/mock/server.mjs",
+    "pack": "node tools/pack.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.61.0"
+  }
+}

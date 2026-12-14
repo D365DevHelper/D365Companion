@@ -1,0 +1,12 @@
+/* Toolbar search box: panel.html?view=popup. Everything here is scoped under html.popup; the side panel is untouched.
+   Fixed 520 x 280 so the box does not resize while typing; longer lists scroll (Chrome allows up to 800 x 600). */
+html.popup, html.popup body { width: 520px; height: 280px; overflow: hidden; }
+.popup #app { width: 520px; height: 280px; }
+/* One line: label, selector, company, Side panel, gear. Wraps to a second line only with many environments. */
+.popup .bar-head { flex-wrap: wrap; row-gap: var(--s1); padding: var(--s2) var(--s2) var(--s2) var(--s3); }
+.popup .envs { flex: 0 1 auto; margin: 0; max-width: 100%; }
+.popup .bar-head .company { flex: 1 1 auto; min-width: 0; }
+.popup .bar-head > .btn { margin-left: 0; }
+.popup #side-panel { margin-left: auto; }
+.popup #popup-foot { flex: none; padding: var(--s1) var(--s3); border-top: 1px solid var(--border-strong); }
+.popup .list { padding-bottom: var(--s2); }

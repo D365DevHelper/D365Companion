@@ -1,0 +1,36 @@
+/* "This page" mode (plan 3.2). Tokens only. */
+#page-mode { overflow-x: hidden; overflow-y: auto; overflow-wrap: anywhere; }
+#page-mode > * { flex-shrink: 0; min-width: 0; }
+#page-mode .row.idrow { border-bottom: 1px solid var(--border); }
+#page-mode .openin { flex-wrap: wrap; gap: var(--s1); padding-block: var(--s1); }
+#page-mode .openin .chip { cursor: pointer; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; height: 20px; padding: 0 var(--s2); font-size: var(--fs-sm); border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg); }
+#page-mode .openin .chip:hover { background: var(--bg-hover-2); }
+#page-mode .openin .chip.prod { color: var(--danger); border-color: var(--danger); font-weight: var(--fw-strong); }
+#page-mode .toolbar input { min-width: 0; }
+/* Narrow panel: Find on page gets its own line under Inspect and More. */
+@media (max-width: 280px) {
+  #page-mode .toolbar { flex-wrap: wrap; padding-block: var(--s1); row-gap: var(--s1); }
+  #page-mode .toolbar input { order: 1; flex-basis: 100%; }
+  #page-mode .toolbar .btn.icon { margin-left: auto; }
+}
+#page-mode .note { padding: var(--s2) var(--s3); margin: 0; }
+#page-mode .opentable, #page-mode .bridge-action .btn { margin: var(--s1) var(--s2); height: auto; min-height: var(--ctl-h); max-width: calc(100% - var(--s4)); text-align: left; }
+#page-mode .guide .row { min-height: var(--row-h); }
+#page-mode .step { padding: var(--s2) var(--s3); border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: var(--s1); }
+#page-mode .step-title { display: flex; gap: var(--s2); font-weight: var(--fw-strong); }
+#page-mode .md p, #page-mode .clamp:not(.open) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#page-mode .clamp:not(.open) > * { display: inline; }
+#page-mode .more-btn { align-self: flex-start; height: auto; padding: 0; color: var(--accent); }
+#page-mode .gap { padding: var(--s1) var(--s3); border-bottom: 1px solid var(--border); }
+#page-mode .md ul, #page-mode .md ol, #page-mode .md pre { margin: 0 0 var(--s1); }
+#page-mode .md ul, #page-mode .md ol { padding-left: var(--s4); }
+#page-mode .md pre { white-space: pre-wrap; }
+#page-mode .act { display: flex; align-items: center; gap: var(--s2); }
+#page-mode .act .btn { flex: none; }
+#page-mode details > summary { padding: var(--s2) var(--s3); }
+#page-mode .diag { border-top: 1px solid var(--border); }
+#page-mode .diag-body { padding: 0 var(--s3) var(--s3); display: flex; flex-direction: column; gap: var(--s2); }
+#page-mode .diag-line { margin: 0; }
+#page-mode .diag-actions { flex-wrap: wrap; gap: var(--s2); padding: 0; }
+#page-mode .diag-line { min-width: 0; }
+#page-mode .diag-report { width: 100%; box-sizing: border-box; font-size: var(--fs-sm); resize: vertical; background: var(--bg-bar); color: var(--fg); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: var(--s2); }

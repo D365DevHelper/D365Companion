@@ -1,0 +1,65 @@
+/* Options tab: single column 720 wide, left aligned. Tokens only; sizes 12/13/15; spacing 4/8/12/16/24. */
+body { overflow: auto; }
+#app { max-width: 720px; padding: var(--s5) var(--s4); }
+#app > h1 { margin-bottom: var(--s3); }
+.add { padding: 0; margin-bottom: var(--s1); }
+.add input { min-width: 0; }
+.bad { color: var(--danger); margin: var(--s1) 0 var(--s2); min-height: 0; }
+.bad:empty { display: none; }
+.empty { padding: var(--s2) 0; margin: 0; }
+#env-list { margin-top: var(--s3); }
+
+/* Two lines per environment: the fields, then the whole address (it is what tells DEV from PROD) with its marks. */
+.env-head, .env-main { display: grid; grid-template-columns: 28px 8px minmax(0, 1fr) 64px 144px 28px 28px; align-items: center; gap: var(--s2); }
+.env-head { border-bottom: 1px solid var(--border-strong); padding: var(--s1) var(--s3) var(--s1) 0; }
+.env-head .c-grip { grid-column: 1 / 3; }
+.env-main { height: auto; min-height: 36px; padding: var(--s1) var(--s3) var(--s1) 0; }
+.env-main input, .env-main select { width: 100%; min-width: 0; }
+.env.over .env-main { box-shadow: inset 0 2px 0 var(--accent); }
+.env.prod .env-main { background: var(--bg-bar); }
+.grip { cursor: grab; color: var(--fg-2); }
+.env-sub { grid-column: 3 / -1; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); align-items: baseline; }
+.c-addr { min-width: 0; overflow-wrap: anywhere; }
+.status { display: flex; gap: var(--s2); align-items: center; white-space: nowrap; }
+.status:empty { display: none; }
+#links-note { margin: var(--s2) 0 0; }
+.prod-word { color: var(--danger); }
+.warn-text { color: var(--warn); }
+.env-confirm { display: flex; align-items: center; gap: var(--s2); padding: var(--s2) var(--s3); background: var(--bg-hover); border-bottom: 1px solid var(--border); }
+.env-more { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); padding: var(--s3) var(--s3) var(--s3) 36px; border-bottom: 1px solid var(--border); }
+.field { display: flex; flex-direction: column; gap: var(--s1); }
+.field input { width: 100%; }
+
+.links { padding: var(--s2) 0 0; flex-wrap: wrap; }
+.transfer-msg { margin: 0; min-height: 0; padding: var(--s1) 0; }
+.transfer-msg:empty { display: none; }
+.import-panel { border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: var(--s3); margin: var(--s2) 0; background: var(--bg-bar); }
+.import-panel p { margin: 0 0 var(--s2); }
+.transfer-actions { padding: 0; flex-wrap: wrap; }
+#shortcuts { margin-top: var(--s4); border-top: 1px solid var(--border-strong); padding-top: var(--s3); }
+#shortcuts fieldset { border: 0; margin: var(--s2) 0 0; padding: 0; min-width: 0; }
+#shortcuts legend { padding: 0; }
+#shortcuts p { margin: 0; }
+.choices { padding: var(--s1) 0; }
+.choice { display: inline-flex; align-items: center; gap: var(--s1); cursor: pointer; }
+.shortcut-list { margin-top: var(--s3); }
+.shortcut-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s1) var(--s3); padding: var(--s1) 0; border-bottom: 1px solid var(--border); }
+.shortcut-keys { font-family: var(--font-mono); }
+.shortcut-actions { padding: var(--s3) 0 0; flex-wrap: wrap; }
+.shortcut-msg { padding-top: var(--s2); }
+.shortcut-msg:empty { display: none; }
+.selectable { user-select: all; overflow-wrap: anywhere; }
+#devsuite { margin-top: var(--s4); border-top: 1px solid var(--border-strong); }
+#devsuite summary { padding-left: 0; }
+.slot:empty::after { content: "Pairing is not available yet."; color: var(--fg-2); display: block; padding: var(--s2) 0; }
+
+.catalog { padding: var(--s3) 0 0; }
+.catalog p { margin: 0 0 var(--s1); }
+/* WP6: D365 Suite app pairing, catalog file, bookmark import preview */
+#pair-note { margin: 0; }
+.pair-form, .pair-actions { padding: var(--s2) 0 0; }
+#pair-info { padding: var(--s2) 0; }
+#pair-info p { margin: 0; }
+.bm-table { width: 100%; border-collapse: collapse; margin: var(--s2) 0; }
+.bm-table th { text-align: left; font-size: var(--fs-sm); font-weight: var(--fw-strong); color: var(--fg-2); border-bottom: 1px solid var(--border-strong); padding: var(--s1) var(--s2); }
+.bm-table td { padding: var(--s1) var(--s2); border-bottom: 1px solid var(--border); }

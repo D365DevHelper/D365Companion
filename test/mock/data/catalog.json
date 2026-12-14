@@ -1,0 +1,601 @@
+{
+  "generated": "seed (fictional values; object names unconfirmed, see UNVERIFIED.md)",
+  "tables": [
+    {
+      "name": "PurchReqTable",
+      "fieldCount": 63
+    },
+    {
+      "name": "PurchReqLine",
+      "fieldCount": 48
+    },
+    {
+      "name": "PurchTable",
+      "fieldCount": 84
+    },
+    {
+      "name": "PurchLine",
+      "fieldCount": 62
+    },
+    {
+      "name": "PurchParmTable",
+      "fieldCount": 54
+    },
+    {
+      "name": "PurchParmLine",
+      "fieldCount": 21
+    },
+    {
+      "name": "ReqTable",
+      "fieldCount": 50
+    },
+    {
+      "name": "ReqLine",
+      "fieldCount": 49
+    },
+    {
+      "name": "ReqPO",
+      "fieldCount": 42
+    },
+    {
+      "name": "VendTable",
+      "fieldCount": 71
+    },
+    {
+      "name": "VendGroup",
+      "fieldCount": 40
+    },
+    {
+      "name": "VendInvoiceJour",
+      "fieldCount": 51
+    },
+    {
+      "name": "VendPackingSlipJour",
+      "fieldCount": 42
+    },
+    {
+      "name": "PaymTerm",
+      "fieldCount": 14
+    },
+    {
+      "name": "DlvTerm",
+      "fieldCount": 17
+    },
+    {
+      "name": "DlvMode",
+      "fieldCount": 37
+    },
+    {
+      "name": "CustTable",
+      "fieldCount": 76
+    },
+    {
+      "name": "CustGroup",
+      "fieldCount": 30
+    },
+    {
+      "name": "CustInvoiceJour",
+      "fieldCount": 35
+    },
+    {
+      "name": "InventTable",
+      "fieldCount": 52
+    },
+    {
+      "name": "InventTableModule",
+      "fieldCount": 39
+    },
+    {
+      "name": "InventItemGroup",
+      "fieldCount": 33
+    },
+    {
+      "name": "InventModelGroup",
+      "fieldCount": 12
+    },
+    {
+      "name": "InventDim",
+      "fieldCount": 56
+    },
+    {
+      "name": "InventLocation",
+      "fieldCount": 28
+    },
+    {
+      "name": "InventSite",
+      "fieldCount": 14
+    },
+    {
+      "name": "InventSum",
+      "fieldCount": 21
+    },
+    {
+      "name": "InventTrans",
+      "fieldCount": 21
+    },
+    {
+      "name": "UnitOfMeasure",
+      "fieldCount": 11
+    },
+    {
+      "name": "UnitOfMeasureConversion",
+      "fieldCount": 50
+    },
+    {
+      "name": "HcmWorker",
+      "fieldCount": 96
+    },
+    {
+      "name": "HcmPerson",
+      "fieldCount": 24
+    },
+    {
+      "name": "DirPartyTable",
+      "fieldCount": 33
+    },
+    {
+      "name": "DirPerson",
+      "fieldCount": 31
+    },
+    {
+      "name": "LogisticsPostalAddress",
+      "fieldCount": 8
+    },
+    {
+      "name": "LogisticsElectronicAddress",
+      "fieldCount": 54
+    },
+    {
+      "name": "CompanyInfo",
+      "fieldCount": 45
+    },
+    {
+      "name": "TaxGroupData",
+      "fieldCount": 34
+    },
+    {
+      "name": "TaxTable",
+      "fieldCount": 26
+    },
+    {
+      "name": "CurrencyExchangeRate",
+      "fieldCount": 30
+    },
+    {
+      "name": "Currency",
+      "fieldCount": 22
+    },
+    {
+      "name": "LedgerTable",
+      "fieldCount": 33
+    },
+    {
+      "name": "MainAccount",
+      "fieldCount": 25
+    },
+    {
+      "name": "DimensionAttribute",
+      "fieldCount": 10
+    },
+    {
+      "name": "DimensionAttributeValue",
+      "fieldCount": 43
+    },
+    {
+      "name": "DefaultDimension",
+      "fieldCount": 13
+    },
+    {
+      "name": "NumberSequenceTable",
+      "fieldCount": 48
+    },
+    {
+      "name": "ProjCategory",
+      "fieldCount": 21
+    },
+    {
+      "name": "ProjTable",
+      "fieldCount": 17
+    },
+    {
+      "name": "BudgetLine",
+      "fieldCount": 41
+    },
+    {
+      "name": "ApprovalTrail",
+      "fieldCount": 40
+    },
+    {
+      "name": "WorkflowWorkItemTable",
+      "fieldCount": 37
+    },
+    {
+      "name": "WorkflowTrackingTable",
+      "fieldCount": 37
+    },
+    {
+      "name": "EcoResProduct",
+      "fieldCount": 31
+    },
+    {
+      "name": "EcoResCategory",
+      "fieldCount": 51
+    },
+    {
+      "name": "EcoResProductTranslation",
+      "fieldCount": 11
+    },
+    {
+      "name": "SysTableBrowserLog",
+      "fieldCount": 32
+    },
+    {
+      "name": "SalesTable",
+      "fieldCount": 11
+    },
+    {
+      "name": "LedgerJournalTrans",
+      "fieldCount": 50
+    },
+    {
+      "name": "CustPackingSlipJour",
+      "fieldCount": 19
+    }
+  ],
+  "entities": [
+    {
+      "name": "PurchaseRequisitionHeaderV2Entity",
+      "publicEntityName": "PurchaseRequisitionHeaderV2Entity",
+      "publicCollectionName": "PurchaseRequisitionHeadersV2",
+      "tables": [
+        {
+          "name": "PurchReqTable",
+          "mapped": 41,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "PurchReqApprovalSummaryEntity",
+      "publicEntityName": "PurchReqApprovalSummaryEntity",
+      "publicCollectionName": "PurchReqApprovalSummaries",
+      "tables": [
+        {
+          "name": "PurchReqTable",
+          "mapped": 3,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "PurchaseRequisitionLineV2Entity",
+      "publicEntityName": "PurchaseRequisitionLineV2Entity",
+      "publicCollectionName": "PurchaseRequisitionLinesV2",
+      "tables": [
+        {
+          "name": "PurchReqLine",
+          "mapped": 30,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderHeaderV2Entity",
+      "publicEntityName": "PurchaseOrderHeaderV2Entity",
+      "publicCollectionName": "PurchaseOrderHeadersV2",
+      "tables": [
+        {
+          "name": "PurchTable",
+          "mapped": 36,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderLineV2Entity",
+      "publicEntityName": "PurchaseOrderLineV2Entity",
+      "publicCollectionName": "PurchaseOrderLinesV2",
+      "tables": [
+        {
+          "name": "PurchLine",
+          "mapped": 24,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "VendorsV2Entity",
+      "publicEntityName": "VendorsV2Entity",
+      "publicCollectionName": "VendorsV2",
+      "tables": [
+        {
+          "name": "VendTable",
+          "mapped": 22,
+          "root": true
+        },
+        {
+          "name": "DirPartyTable",
+          "mapped": 4
+        }
+      ]
+    },
+    {
+      "name": "CustomersV3Entity",
+      "publicEntityName": "CustomersV3Entity",
+      "publicCollectionName": "CustomersV3",
+      "tables": [
+        {
+          "name": "CustTable",
+          "mapped": 20,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "ReleasedProductsV2Entity",
+      "publicEntityName": "ReleasedProductsV2Entity",
+      "publicCollectionName": "ReleasedProductsV2",
+      "tables": [
+        {
+          "name": "InventTable",
+          "mapped": 22,
+          "root": true
+        },
+        {
+          "name": "EcoResProduct",
+          "mapped": 5
+        }
+      ]
+    },
+    {
+      "name": "WarehousesV2Entity",
+      "publicEntityName": "WarehousesV2Entity",
+      "publicCollectionName": "WarehousesV2",
+      "tables": [
+        {
+          "name": "InventLocation",
+          "mapped": 12,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "SitesV2Entity",
+      "publicEntityName": "SitesV2Entity",
+      "publicCollectionName": "SitesV2",
+      "tables": [
+        {
+          "name": "InventSite",
+          "mapped": 9,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "UnitsOfMeasureEntity",
+      "publicEntityName": "UnitsOfMeasureEntity",
+      "publicCollectionName": "UnitsOfMeasure",
+      "tables": [
+        {
+          "name": "UnitOfMeasure",
+          "mapped": 6,
+          "root": true
+        }
+      ]
+    },
+    {
+      "name": "WorkersV2Entity",
+      "publicEntityName": "WorkersV2Entity",
+      "publicCollectionName": "WorkersV2",
+      "tables": [
+        {
+          "name": "HcmWorker",
+          "mapped": 15,
+          "root": true
+        }
+      ]
+    }
+  ],
+  "menuItems": [
+    {
+      "name": "PurchReqTableListPage",
+      "label": "All purchase requisitions",
+      "kind": "display"
+    },
+    {
+      "name": "PurchReqTable",
+      "label": "Purchase requisition",
+      "kind": "display"
+    },
+    {
+      "name": "PurchReqTableApprovalPage",
+      "label": "Requisition approval",
+      "kind": "action"
+    },
+    {
+      "name": "PurchTableListPage",
+      "label": "All purchase orders",
+      "kind": "display"
+    },
+    {
+      "name": "PurchTable",
+      "label": "Purchase order",
+      "kind": "display"
+    },
+    {
+      "name": "PurchLineListPage",
+      "label": "Purchase order lines",
+      "kind": "display"
+    },
+    {
+      "name": "VendTableListPage",
+      "label": "All vendors",
+      "kind": "display"
+    },
+    {
+      "name": "VendTable",
+      "label": "Vendor",
+      "kind": "display"
+    },
+    {
+      "name": "VendInvoiceJourListPage",
+      "label": "Vendor invoice journal",
+      "kind": "display"
+    },
+    {
+      "name": "CustTableListPage",
+      "label": "All customers",
+      "kind": "display"
+    },
+    {
+      "name": "CustTable",
+      "label": "Customer",
+      "kind": "display"
+    },
+    {
+      "name": "CustInvoiceJourListPage",
+      "label": "Customer invoice journal",
+      "kind": "display"
+    },
+    {
+      "name": "EcoResProductListPage",
+      "label": "Released products",
+      "kind": "display"
+    },
+    {
+      "name": "EcoResProductDetailsPage",
+      "label": "Product details",
+      "kind": "display"
+    },
+    {
+      "name": "InventTableListPage",
+      "label": "Released products (legacy)",
+      "kind": "display"
+    },
+    {
+      "name": "InventLocationListPage",
+      "label": "Warehouses",
+      "kind": "display"
+    },
+    {
+      "name": "InventSiteListPage",
+      "label": "Sites",
+      "kind": "display"
+    },
+    {
+      "name": "UnitOfMeasureListPage",
+      "label": "Units of measure",
+      "kind": "display"
+    },
+    {
+      "name": "HcmWorkerListPage",
+      "label": "Workers",
+      "kind": "display"
+    },
+    {
+      "name": "SysTableBrowser",
+      "label": "Table browser",
+      "kind": "display"
+    },
+    {
+      "name": "SysClassRunner",
+      "label": "Class runner",
+      "kind": "action"
+    },
+    {
+      "name": "LedgerJournalTableListPage",
+      "label": "General journals",
+      "kind": "display"
+    },
+    {
+      "name": "ProjTableListPage",
+      "label": "Projects",
+      "kind": "display"
+    },
+    {
+      "name": "InventOnhandListPage",
+      "label": "On-hand inventory",
+      "kind": "display"
+    },
+    {
+      "name": "InventTransListPage",
+      "label": "Inventory transactions",
+      "kind": "display"
+    },
+    {
+      "name": "DimensionAttributeListPage",
+      "label": "Financial dimensions",
+      "kind": "display"
+    },
+    {
+      "name": "MainAccountListPage",
+      "label": "Main accounts",
+      "kind": "display"
+    },
+    {
+      "name": "CompanyInfoListPage",
+      "label": "Legal entities",
+      "kind": "display"
+    },
+    {
+      "name": "NumberSequenceGroupListPage",
+      "label": "Number sequences",
+      "kind": "display"
+    },
+    {
+      "name": "WorkflowConfigurationListPage",
+      "label": "Workflows",
+      "kind": "display"
+    },
+    {
+      "name": "CurrencyExchangeRateListPage",
+      "label": "Exchange rates",
+      "kind": "display"
+    },
+    {
+      "name": "TaxGroupListPage",
+      "label": "Tax groups",
+      "kind": "display"
+    },
+    {
+      "name": "PaymTermListPage",
+      "label": "Payment terms",
+      "kind": "display"
+    },
+    {
+      "name": "DlvTermListPage",
+      "label": "Delivery terms",
+      "kind": "display"
+    },
+    {
+      "name": "SysUserInfoListPage",
+      "label": "Users",
+      "kind": "display"
+    },
+    {
+      "name": "SysDatabaseLogListPage",
+      "label": "Database log",
+      "kind": "display"
+    },
+    {
+      "name": "PurchParmTableListPage",
+      "label": "Purchase parameters",
+      "kind": "display"
+    },
+    {
+      "name": "VendPackingSlipJourListPage",
+      "label": "Packing slip journal",
+      "kind": "display"
+    },
+    {
+      "name": "PurchPackingSlipListPage",
+      "label": "Product receipts",
+      "kind": "display"
+    },
+    {
+      "name": "DefaultDimensionListPage",
+      "label": "Default dimensions",
+      "kind": "display"
+    }
+  ]
+}

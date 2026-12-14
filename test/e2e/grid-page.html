@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+<meta charset="utf-8"><title>grid test page</title>
+<link rel="stylesheet" href="/src/ui/tokens.css"><link rel="stylesheet" href="/src/ui/base.css"><link rel="stylesheet" href="/src/ui/grid.css">
+<style>#host { position: fixed; inset: 0 0 40px 0; } #bar { position: fixed; bottom: 0; height: 40px; left: 0; right: 0; display: flex; gap: 8px; align-items: center; padding: 0 8px; }</style>
+</head>
+<body>
+<div id="host"></div><div id="bar"><button class="btn" id="chooser">Columns</button><span id="log" class="muted small"></span></div>
+<script type="module">
+import { createGrid } from "/src/ui/grid.js";
+// window.mount(cols, rows, pinned): synthetic data generated from indices, nothing stored.
+window.events = [];
+window.mount = (nCols, nRows, pinned = ["Col0", "Col1"], extra = {}) => {
+  const columns = Array.from({ length: nCols }, (_, i) => ({ name: "Col" + i, label: i === 3 ? "Quantity" : undefined, align: i === 3 ? "right" : undefined }));
+  const value = (r, n) => (extra.value ? extra.value(r, n) : `${n}:${r}`);
+  const t0 = performance.now();
+  window.grid?.destroy();
+  window.grid = createGrid(document.getElementById("host"), {
+    columns, pinned, rowCount: nRows, cell: value,
+    onSort: (n, d) => window.events.push(["sort", n, d]),
+    onRowClick: (r, i) => window.events.push(["row", r, i.column]),
+    onChange: (s) => window.events.push(["change", s.what]),
+  });
+  return performance.now() - t0;
+};
+document.getElementById("chooser").onclick = (e) => window.grid.openChooser(e.currentTarget);
+window.ready = true;
+</script>
+</body></html>

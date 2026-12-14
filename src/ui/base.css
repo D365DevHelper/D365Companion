@@ -1,0 +1,68 @@
+/* Base styles on tokens.css. Components use tokens only: no literal colours, sizes 11/13/15, spacing 4/8/12/16/24. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); }
+/* Chrome styles extension pages with `body { font-size: 75% }`; without this all inherited text is 9.75 px. */
+body { overflow: hidden; font-size: var(--fs-md); }
+h1, h2, h3 { margin: 0; font-size: var(--fs-lg); font-weight: var(--fw-strong); }
+code, pre, kbd { font-family: var(--font-mono); font-size: inherit; }
+strong, b { font-weight: var(--fw-strong); }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
+
+/* surface tiers; strong lines on tinted surfaces */
+.s-bar { background: var(--bg-bar); }
+.s-head { background: var(--bg-head); }
+.s-chrome, .s-tabs { background: var(--bg-sidebar); }
+.s-group { background: var(--bg-bar); }
+.s-bar, .s-head, .s-chrome, .s-tabs, .s-group { --bg-hover: var(--bg-hover-2); --border: var(--border-strong); }
+.rule { padding-bottom: var(--s1); border-bottom: 1px solid var(--border-strong); margin-bottom: var(--s2); }
+
+/* layout helpers */
+.row { display: flex; align-items: center; gap: var(--s2); min-height: var(--row-h); padding: 0 var(--s3); }
+.grow { flex: 1; min-width: 0; }
+.stack { display: flex; flex-direction: column; gap: var(--s2); }
+.muted { color: var(--fg-2); }
+.small { font-size: var(--fs-sm); }
+.mono { font-family: var(--font-mono); }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hidden { display: none !important; }
+.region { border-bottom: 1px solid var(--border-strong); }
+
+/* controls */
+button, input, select, textarea { font: inherit; color: inherit; }
+.btn, input[type="text"], input[type="search"], input:not([type]), select {
+  height: var(--ctl-h); padding: 0 var(--s2); border-radius: var(--radius);
+  border: 1px solid var(--border-strong); background: var(--bg);
+}
+.btn { cursor: pointer; display: inline-flex; align-items: center; gap: var(--s1); }
+.btn:hover { background: var(--bg-hover); }
+.btn[aria-pressed="true"] { background: var(--bg-select); }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.btn.primary:hover { filter: brightness(1.08); }
+.btn.ghost { border-color: transparent; background: transparent; }
+.btn.ghost:hover { background: var(--bg-hover); }
+.btn.icon { width: var(--ctl-h); padding: 0; justify-content: center; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+input::placeholder { color: var(--fg-2); }
+
+/* list rows: 28 px, hairline between, neutral selection */
+.item { display: flex; align-items: center; gap: var(--s2); height: var(--row-h); padding: 0 var(--s3); border-bottom: 1px solid var(--border); cursor: default; }
+.item:hover { background: var(--bg-hover); }
+.item[aria-selected="true"] { background: var(--bg-select); }
+.section-label { font-size: var(--fs-sm); font-weight: var(--fw-strong); color: var(--fg-2); padding: var(--s2) var(--s3) var(--s1); }
+
+/* environment dot + kind colours (a dot and text, never a filled pill) */
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--fg-2); flex: none; }
+.dot.prod { background: var(--k-prod); } .dot.preprod { background: var(--k-preprod); } .dot.uat { background: var(--k-uat); }
+.dot.test { background: var(--k-test); } .dot.dev { background: var(--k-dev); } .dot.other { background: var(--k-other); }
+
+/* closed disclosure for advanced content */
+details > summary { cursor: pointer; padding: var(--s2) var(--s3); color: var(--fg-2); }
+details[open] > summary { color: var(--fg); }
+svg.icon { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* bridge-action.js: the reason a D365 Suite app call failed, under its button */
+.bridge-action { align-items: flex-start; }
+.bridge-msg { margin: var(--s1) 0 0; }
+.bridge-msg.bad { color: var(--danger); }
+.bridge-msg:empty { display: none; }

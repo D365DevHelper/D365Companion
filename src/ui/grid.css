@@ -1,0 +1,46 @@
+/* Grid: tokens only (src/ui/tokens.css). 28 px rows, 13 px text, light and dark through the token pairs. Never set style attributes
+   as strings; the grid sets widths and offsets through CSSOM. */
+.cg { position: relative; height: 100%; min-height: 0; background: var(--bg); color: var(--fg); font-size: var(--fs-md); }
+.cg-scroll { position: absolute; inset: 0; overflow: auto; outline: none; }
+.cg-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cg-head { position: sticky; top: 0; z-index: 3; display: flex; height: var(--row-h); background: var(--bg-head); border-bottom: 1px solid var(--border-strong); }
+.cg-body { position: relative; }
+.cg-row { position: absolute; left: 0; display: flex; height: var(--row-h); background: var(--bg); border-bottom: 1px solid var(--border); }
+.cg-row:hover { background: var(--bg-hover); }
+.cg-row.sel { background: var(--bg-select); }
+.cg-spacer { flex: none; height: 100%; }
+.cg-cell, .cg-hcell { flex: none; height: 100%; min-width: 0; overflow: hidden; }
+.cg-cell { padding: 0 var(--s2); line-height: calc(var(--row-h) - 1px); white-space: nowrap; text-overflow: ellipsis; }
+.cg-cell.right { text-align: right; font-variant-numeric: tabular-nums; }
+.cg-cell.act { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cg-pin { position: sticky; z-index: 2; background: inherit; }
+.cg-head .cg-pin { position: sticky; z-index: 4; background: var(--bg-head); }
+.cg-pin-last { border-right: 1px solid var(--border-strong); }
+.cg-hcell { position: relative; display: flex; align-items: center; font-weight: var(--fw-strong); border-right: 1px solid var(--border); }
+.cg-hbtn, .cg-hmenu { border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; height: 100%; display: flex; align-items: center; gap: var(--s1); }
+.cg-hbtn { flex: 1; min-width: 0; padding: 0 var(--s2); text-align: left; }
+.cg-hbtn:hover, .cg-hmenu:hover { background: var(--bg-hover-2); }
+.cg-hmenu { width: 20px; justify-content: center; flex: none; opacity: 0; }
+.cg-hcell:hover .cg-hmenu, .cg-hmenu:focus-visible { opacity: 1; }
+.cg-sort { display: inline-flex; flex: none; color: var(--accent); }
+.cg-sort.asc svg { transform: rotate(180deg); }
+.cg-rz { position: absolute; top: 0; right: -3px; width: 7px; height: 100%; cursor: col-resize; z-index: 5; }
+.cg-rz:hover, .cg-rz.on { background: var(--accent); opacity: 0.5; }
+
+/* popovers (header menu, column chooser) */
+.cg-pop { position: fixed; z-index: 50; background: var(--bg-elev); color: var(--fg); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow); font-size: var(--fs-md); }
+.cg-menu { min-width: 176px; padding: var(--s1) 0; }
+.cg-mi { display: block; width: 100%; height: var(--row-h); padding: 0 var(--s3); border: 0; background: transparent; text-align: left; cursor: pointer; }
+.cg-mi:hover:not(:disabled), .cg-mi:focus-visible { background: var(--bg-hover); }
+.cg-mi:disabled { color: var(--fg-2); cursor: default; }
+.cg-sep { height: 1px; margin: var(--s1) 0; background: var(--border); }
+.cg-chooser { width: 280px; display: flex; flex-direction: column; max-height: min(480px, 70vh); }
+.cg-ch-head { display: flex; align-items: center; gap: var(--s1); padding: var(--s2); border-bottom: 1px solid var(--border); }
+.cg-ch-head input { flex: 1; min-width: 0; }
+.cg-list { overflow: auto; flex: 1; padding: var(--s1) 0; }
+.cg-opt { display: flex; align-items: center; gap: var(--s2); height: var(--row-h); padding: 0 var(--s2) 0 var(--s3); }
+.cg-name { display: flex; align-items: center; flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.cg-name:hover:not(:disabled) { color: var(--accent); }
+.cg-name:disabled { color: var(--fg-2); cursor: default; }
+.cg-opt:hover { background: var(--bg-hover); }
+.cg-ch-foot { padding: var(--s1) var(--s3); border-top: 1px solid var(--border); }

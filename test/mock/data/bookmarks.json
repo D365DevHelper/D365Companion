@@ -1,0 +1,334 @@
+{
+  "checksum": "",
+  "roots": {
+    "bookmark_bar": {
+      "id": "1",
+      "name": "Bookmarks bar",
+      "type": "folder",
+      "guid": "00000000-0000-4000-8000-000000000001",
+      "date_added": "13380000000000000",
+      "date_modified": "13380000000000000",
+      "children": [
+        {
+          "id": "10",
+          "name": "DEV",
+          "type": "folder",
+          "guid": "00000000-0000-4000-8000-000000000011",
+          "date_added": "13380000000000000",
+          "date_modified": "13380000000000000",
+          "children": [
+            {
+              "id": "11",
+              "name": "All purchase requisitions",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000012",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=PurchReqTableListPage"
+            },
+            {
+              "id": "12",
+              "name": "Purchase requisition",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000013",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=PurchReqTable"
+            },
+            {
+              "id": "13",
+              "name": "Purchase order",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000014",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=PurchTable"
+            },
+            {
+              "id": "14",
+              "name": "All purchase orders",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000015",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=PurchTableListPage"
+            },
+            {
+              "id": "15",
+              "name": "Vendor",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000016",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=VendTable"
+            },
+            {
+              "id": "16",
+              "name": "All vendors",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000017",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=VendTableListPage"
+            },
+            {
+              "id": "17",
+              "name": "Customer",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000018",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=CustTable"
+            },
+            {
+              "id": "18",
+              "name": "Released products",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000019",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=EcoResProductListPage"
+            },
+            {
+              "id": "19",
+              "name": "Warehouses",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000020",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=InventLocationListPage"
+            },
+            {
+              "id": "20",
+              "name": "Table browser (PurchReqTable)",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000021",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://dev.fno.localhost:4300/?cmp=USMF&mi=SysTableBrowser&tableName=PurchReqTable"
+            }
+          ]
+        },
+        {
+          "id": "21",
+          "name": "UAT",
+          "type": "folder",
+          "guid": "00000000-0000-4000-8000-000000000022",
+          "date_added": "13380000000000000",
+          "date_modified": "13380000000000000",
+          "children": [
+            {
+              "id": "22",
+              "name": "All purchase requisitions",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000023",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=PurchReqTableListPage"
+            },
+            {
+              "id": "23",
+              "name": "Purchase requisition",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000024",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=PurchReqTable"
+            },
+            {
+              "id": "24",
+              "name": "Purchase order",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000025",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=PurchTable"
+            },
+            {
+              "id": "25",
+              "name": "All purchase orders",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000026",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=PurchTableListPage"
+            },
+            {
+              "id": "26",
+              "name": "Vendor",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000027",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=VendTable"
+            },
+            {
+              "id": "27",
+              "name": "All vendors",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000028",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=VendTableListPage"
+            },
+            {
+              "id": "28",
+              "name": "Customer",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000029",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=CustTable"
+            },
+            {
+              "id": "29",
+              "name": "Released products",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000030",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=EcoResProductListPage"
+            },
+            {
+              "id": "30",
+              "name": "Warehouses",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000031",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=InventLocationListPage"
+            },
+            {
+              "id": "31",
+              "name": "Table browser (PurchReqTable)",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000032",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://uat.fno.localhost:4300/?cmp=USMF&mi=SysTableBrowser&tableName=PurchReqTable"
+            }
+          ]
+        },
+        {
+          "id": "32",
+          "name": "PROD",
+          "type": "folder",
+          "guid": "00000000-0000-4000-8000-000000000033",
+          "date_added": "13380000000000000",
+          "date_modified": "13380000000000000",
+          "children": [
+            {
+              "id": "33",
+              "name": "All purchase requisitions",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000034",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=PurchReqTableListPage"
+            },
+            {
+              "id": "34",
+              "name": "Purchase requisition",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000035",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=PurchReqTable"
+            },
+            {
+              "id": "35",
+              "name": "Purchase order",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000036",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=PurchTable"
+            },
+            {
+              "id": "36",
+              "name": "All purchase orders",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000037",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=PurchTableListPage"
+            },
+            {
+              "id": "37",
+              "name": "Vendor",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000038",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=VendTable"
+            },
+            {
+              "id": "38",
+              "name": "All vendors",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000039",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=VendTableListPage"
+            },
+            {
+              "id": "39",
+              "name": "Customer",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000040",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=CustTable"
+            },
+            {
+              "id": "40",
+              "name": "Released products",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000041",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=EcoResProductListPage"
+            },
+            {
+              "id": "41",
+              "name": "Warehouses",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000042",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=InventLocationListPage"
+            },
+            {
+              "id": "42",
+              "name": "Table browser (PurchReqTable)",
+              "type": "url",
+              "guid": "00000000-0000-4000-8000-000000000043",
+              "date_added": "13380000000000000",
+              "date_last_used": "0",
+              "url": "http://prod.fno.localhost:4300/?cmp=USMF&mi=SysTableBrowser&tableName=PurchReqTable"
+            }
+          ]
+        }
+      ]
+    },
+    "other": {
+      "id": "2",
+      "name": "Other bookmarks",
+      "type": "folder",
+      "guid": "00000000-0000-4000-8000-000000000002",
+      "date_added": "13380000000000000",
+      "date_modified": "0",
+      "children": []
+    },
+    "synced": {
+      "id": "3",
+      "name": "Mobile bookmarks",
+      "type": "folder",
+      "guid": "00000000-0000-4000-8000-000000000003",
+      "date_added": "13380000000000000",
+      "date_modified": "0",
+      "children": []
+    }
+  },
+  "version": 1
+}

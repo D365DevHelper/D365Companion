@@ -1,0 +1,86 @@
+/* Side panel (plan 3.1). Tokens only; 4/8 spacing; sizes from tokens. */
+#app { position: relative; display: flex; flex-direction: column; height: 100vh; overflow: clip; }
+/* No min-width and nothing wider than the panel: a sideways-scrolled side panel has no scrollbar to get back (plan 3.1). */
+.mode { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; position: relative; }
+/* Head: "Open links in" + segmented environment selector. Production tints the whole head under a danger rule. */
+#env-bar { border-bottom: 1px solid var(--border-strong); }
+#env-bar.prod { background: color-mix(in srgb, var(--danger) 14%, var(--bg)); box-shadow: inset 0 4px 0 var(--danger); border-bottom: 2px solid var(--danger); }
+.bar-head { display: flex; align-items: center; gap: var(--s2); min-height: 32px; padding: var(--s1) var(--s2) 0 var(--s3); }
+#env-label { flex: none; }
+.bar-label { flex: 0 1 auto; min-width: 0; font-weight: var(--fw-strong); }
+/* The company takes the room left and wraps (never cut off: it says PRODUCTION); the gear keeps the right edge. */
+.bar-head .company { flex: 1 1 0; min-width: 6em; text-align: right; }
+.bar-head > .btn { flex: none; margin-left: auto; }
+.envs { display: flex; flex-wrap: wrap; gap: 1px; margin: 0 var(--s3) var(--s2); background: var(--border-strong); border: 1px solid var(--border-strong); border-radius: var(--radius); overflow: hidden; }
+.envbtn { --k: var(--k-other); flex: 1 0 auto; min-width: 0; max-width: 100%; display: inline-flex; justify-content: center; height: 28px; align-items: center; padding: 0 var(--s2); border: 0; background: var(--bg); color: var(--k); font-weight: var(--fw-strong); cursor: pointer; }
+.envbtn.prod { --k: var(--k-prod); } .envbtn.preprod { --k: var(--k-preprod); } .envbtn.uat { --k: var(--k-uat); } .envbtn.test { --k: var(--k-test); } .envbtn.dev { --k: var(--k-dev); }
+.envbtn:hover { background: var(--bg-hover); }
+.envbtn[aria-pressed="true"] { background: var(--k); color: var(--bg); }
+.envbtn:focus-visible { outline: 2px solid var(--fg); outline-offset: -3px; }
+.company.prod { color: var(--danger); font-weight: var(--fw-strong); }
+.company.warn { font-size: var(--fs-md); font-weight: var(--fw-strong); color: var(--bg); background: var(--warn); padding: 0 var(--s2); border-radius: var(--radius); }
+#mode-tabs { display: flex; border-bottom: 1px solid var(--border-strong); }
+.tab { padding: var(--s1) var(--s3); border: 0; background: transparent; cursor: pointer; color: var(--fg-2); height: 28px; }
+.tab[aria-selected="true"] { color: var(--fg); font-weight: var(--fw-strong); background: var(--bg-select); }
+.tab:hover { background: var(--bg-hover); }
+
+.search-row { display: flex; align-items: center; gap: var(--s2); padding: var(--s2); border-bottom: 1px solid var(--border-strong); }
+.search-row input { flex: 1; min-width: 0; }
+.search-row .btn { flex: none; }
+.list { flex: 1; overflow-x: hidden; overflow-y: auto; padding-bottom: var(--s4); }
+.note, .empty { padding: var(--s2) var(--s3); margin: 0; overflow-wrap: anywhere; }
+.empty { padding: var(--s4) var(--s3); }
+.empty p { margin: 0; }
+/* Flat list: plain headings, one row per link, kind tag at the right edge. */
+.heading, .recent { border-bottom: 1px solid var(--border); }
+.item .name { flex: 0 1 auto; min-width: 0; }
+.item .kind { flex: none; }
+.item .rename { flex: 1; min-width: 0; height: 22px; }
+.heading .rename { width: 100%; height: 22px; }
+.heading { display: flex; align-items: center; gap: var(--s2); }
+.heading > div, .heading > input { flex: 1; min-width: 0; }
+.path { display: flex; min-width: 0; max-width: 100%; }
+.path .up { flex: 0 1 auto; min-width: 0; }
+.path .leaf { flex: 0 0 auto; max-width: 100%; white-space: pre; }
+.item .kind-icon { display: inline-flex; flex: none; width: 16px; }
+/* The "..." of a link or heading: takes no room until hover, selection or keyboard focus; always shown where there is no hover.
+   Idle it is 0 px wide and its negative margin cancels the flex gap. It stays focusable. */
+.row-more { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 0; height: 20px; margin: 0 0 0 calc(-1 * var(--s2)); padding: 0; overflow: hidden; border: 0; border-radius: var(--radius); background: transparent; color: var(--fg-2); cursor: pointer; }
+.heading .row-more { height: 16px; }
+.item:hover .row-more, .item:focus-within .row-more, .item[aria-selected="true"] .row-more, .heading:hover .row-more, .heading:focus-within .row-more { width: 20px; margin: 0 calc(-1 * var(--s2)) 0 0; }
+.row-more:hover { background: var(--bg-hover); color: var(--fg); }
+@media (hover: none) { .row-more { width: 20px; margin: 0 calc(-1 * var(--s2)) 0 0; } }
+.heading:focus-visible, .menu .item:focus-visible { outline-offset: -2px; }
+.undo { display: flex; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2) var(--s1) var(--s3); border-bottom: 1px solid var(--border-strong); }
+.undo span { min-width: 0; }
+.undo .btn { flex: none; }
+/* Unavailable: the dimmer text token (not opacity), so the name stays readable; the reason is next to it. */
+.item.off .name { color: var(--fg-2); }
+.item .why { flex: none; max-width: 30%; }
+
+.menu { position: absolute; z-index: 5; min-width: 160px; max-width: 100%; max-height: 100%; overflow-y: auto; background: var(--bg-elev); border: 1px solid var(--border-strong); border-radius: var(--radius); box-shadow: var(--shadow); }
+.menu .item { width: 100%; min-height: var(--row-h); border: 0; border-bottom: 1px solid var(--border); background: transparent; text-align: left; cursor: pointer; }
+.menu .item:last-child { border-bottom: 0; }
+.menu .item:hover { background: var(--bg-hover); }
+.menu .item:disabled { color: var(--fg-2); opacity: 0.5; cursor: default; background: transparent; }
+.menu-note { margin: 0; padding: var(--s2) var(--s3); overflow-wrap: anywhere; }
+.menu .heading-name { display: block; width: calc(100% - var(--s2)); margin: var(--s1); }
+
+/* A Forms row: the menu item's label after the name, muted; the name keeps the room it needs, the label takes what is left. */
+.item .label { flex: 1 1 0; min-width: 0; }
+/* "Open <Name>" block: destination word first, what it does (shrinks first, may vanish), the key at the right edge.
+   The selected row Enter would open says "Enter": the form row, and Table data in place of "Shift+Enter". */
+.item.open .dest { flex: none; min-width: 7em; font-weight: var(--fw-strong); white-space: nowrap; }
+.item.open .desc { flex: 1 1 0; min-width: 0; }
+.item.open .desc.prod { color: var(--danger); font-weight: var(--fw-strong); }
+.item.open .keyhint { flex: none; white-space: nowrap; }
+.item.open .keyhint.enter { display: none; }
+.item.open[aria-selected="true"] .keyhint.enter { display: inline; }
+.item.open[aria-selected="true"] .keyhint.swap { display: none; }
+/* A narrow panel: what the row does goes under the destination word instead of being cut to a few letters. */
+@media (max-width: 280px) {
+  .item.open { flex-wrap: wrap; height: auto; min-height: var(--row-h); row-gap: 0; padding-top: var(--s1); padding-bottom: var(--s1); }
+  .item.open .dest { flex: 1 1 auto; }
+  .item.open .desc { order: 9; flex: 1 0 100%; }
+  .item.open .desc:empty { display: none; }
+}
